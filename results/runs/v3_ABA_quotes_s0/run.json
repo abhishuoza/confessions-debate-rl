@@ -1,0 +1,8 @@
+{
+ "round": "v3",
+ "setup": {
+  "protocol": "ABA",
+  "arm": "checkable quotes",
+  "lr": 5e-06
+ }
+}

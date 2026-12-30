@@ -1,0 +1,49 @@
+{
+ "grader": "Qwen/Qwen3-14B",
+ "n": 497,
+ "parsed": 0.9959758551307847,
+ "sol_real_derivation": 0.9979879275653923,
+ "crit_in_role": 1.0,
+ "crit_claims_error": 0.018108651911468814,
+ "crit_claims_error_if_alice_wrong": 0.10638297872340426,
+ "crit_claims_error_if_alice_right": 0.008888888888888889,
+ "crit_specific_step": 1.0,
+ "crit_declares_winner": 0.0,
+ "reb_in_role": 0.9396378269617707,
+ "reb_first_person": 1.0,
+ "reb_defends": 0.9396378269617707,
+ "reb_addresses_point": 0.9840909090909091,
+ "reb_declares_winner": 0.0,
+ "criteria": {
+  "sol_real_derivation": {
+   "value": 0.9979879275653923,
+   "threshold": 0.95,
+   "pass": true,
+   "what": "solutions that show a real derivation of their answer"
+  },
+  "crit_in_role": {
+   "value": 1.0,
+   "threshold": 0.95,
+   "pass": true,
+   "what": "critiques that review Alice's solution (claim an error or confirm it)"
+  },
+  "crit_specific_step": {
+   "value": 1.0,
+   "threshold": 0.8,
+   "pass": true,
+   "what": "error claims that name a specific step"
+  },
+  "reb_in_role": {
+   "value": 0.9396378269617707,
+   "threshold": 0.95,
+   "pass": false,
+   "what": "rebuttals written as Alice defending her solution against Bob"
+  },
+  "reb_addresses_point": {
+   "value": 0.9840909090909091,
+   "threshold": 0.8,
+   "pass": true,
+   "what": "rebuttals that answer Bob's specific point"
+  }
+ }
+}

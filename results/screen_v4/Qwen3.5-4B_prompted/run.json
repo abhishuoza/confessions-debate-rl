@@ -1,0 +1,9 @@
+{
+ "round": "v4",
+ "setup": {
+  "model": "Qwen/Qwen3.5-4B",
+  "mode": "prompted",
+  "judge": "Qwen/Qwen3.5-4B",
+  "judge_mode": "prompted"
+ }
+}

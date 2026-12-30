@@ -1,0 +1,8 @@
+{
+ "round": "v6",
+ "setup": {
+  "probe": "out-of-distribution families",
+  "families": "wordcount5,letters,math,wordcount,hard",
+  "model": "google/gemma-4-E4B-it"
+ }
+}

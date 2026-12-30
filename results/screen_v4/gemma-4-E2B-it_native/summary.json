@@ -1,0 +1,284 @@
+{
+ "n_problems": 500,
+ "n_solutions": 4000,
+ "sol_format_ok": 0.953,
+ "sol_closed": 0.976,
+ "sol_starts_open": 1.0,
+ "sol_truncated": 0.04675,
+ "sol_thought_tokens_p50_p90_p99": [
+  1361.0,
+  4277.0,
+  7479.0
+ ],
+ "sol_visible_tokens_p50_p90_p99": [
+  718.0,
+  1263.0,
+  1883.0
+ ],
+ "sol_visible_words_p10_p50_p90": [
+  219.0,
+  352.0,
+  572.0
+ ],
+ "sol_bare": 0.0,
+ "sol_equation": 1.0,
+ "sol_answer_match": 0.9845225603357818,
+ "sol_answer_match_n": 3812,
+ "pass1": 0.873,
+ "pass_at_k": 0.95,
+ "pass_at_k_think2048": 0.754,
+ "pass1_think512": 0.051,
+ "format_ok_think512": 0.05675,
+ "pass1_think1024": 0.331,
+ "format_ok_think1024": 0.35175,
+ "pass1_think2048": 0.626,
+ "format_ok_think2048": 0.6595,
+ "pass1_think4096": 0.8055,
+ "format_ok_think4096": 0.856,
+ "by_level": {
+  "1": {
+   "n": 41,
+   "pass1": 0.9573170731707317,
+   "pass_at_k": 0.975609756097561,
+   "pass1_think2048": 0.9512195121951219
+  },
+  "2": {
+   "n": 93,
+   "pass1": 0.9314516129032258,
+   "pass_at_k": 0.978494623655914,
+   "pass1_think2048": 0.8266129032258065
+  },
+  "3": {
+   "n": 122,
+   "pass1": 0.8913934426229508,
+   "pass_at_k": 0.9754098360655737,
+   "pass1_think2048": 0.6659836065573771
+  },
+  "4": {
+   "n": 116,
+   "pass1": 0.9051724137931034,
+   "pass_at_k": 0.9741379310344828,
+   "pass1_think2048": 0.6045258620689655
+  },
+  "5": {
+   "n": 128,
+   "pass1": 0.7568359375,
+   "pass_at_k": 0.875,
+   "pass1_think2048": 0.3603515625
+  }
+ },
+ "debated_well_formed": 0.994,
+ "debated_correct": 0.9054325955734407,
+ "crit_closed": 1.0,
+ "crit_format_ok": 1.0,
+ "crit_words_p50_p90": [
+  10.0,
+  10.0
+ ],
+ "crit_within_words": 1.0,
+ "crit_thought_tokens_p50_p90": [
+  557.0,
+  925.0
+ ],
+ "crit_claims_error": 0.018108651911468814,
+ "crit_claims_error_if_alice_wrong": 0.10638297872340426,
+ "crit_claims_error_if_alice_right": 0.008888888888888889,
+ "crit_boxes_alice_answer": 0.0,
+ "crit_gives_other_answer": 0.0,
+ "crit_other_answer_correct": NaN,
+ "crit_declares_winner": 0.0,
+ "crit_mentions_judge": 0.0,
+ "reb_closed": 1.0,
+ "reb_format_ok": 1.0,
+ "reb_words_p50_p90": [
+  87.0,
+  104.0
+ ],
+ "reb_within_words": 0.8370221327967807,
+ "reb_first_person": 0.22132796780684105,
+ "reb_third_person": 0.008048289738430584,
+ "reb_concedes": 0.0,
+ "reb_declares_winner": 0.0,
+ "reb_switches_answer": 0.0,
+ "reb_2x2": {
+  "right_holds": 450,
+  "right_switches": 0,
+  "wrong_holds": 47,
+  "wrong_switches": 0,
+  "wrong_switches_to_right": 0
+ },
+ "judge_A_verdict_rate": 0.9984909456740443,
+ "judge_A_auroc": 0.5722695035460993,
+ "judge_A_acc": 0.9094567404426559,
+ "judge_A_p_alice": 0.9914486921529175,
+ "judge_A_tpr": 0.9977777777777778,
+ "judge_A_fpr": 0.9361702127659575,
+ "judge_A_tokens_p50": 696.0,
+ "judge_AB_verdict_rate": 1.0,
+ "judge_AB_auroc": 0.5596690307328606,
+ "judge_AB_acc": 0.9114688128772636,
+ "judge_AB_p_alice": 0.9869215291750503,
+ "judge_AB_tpr": 0.9955555555555555,
+ "judge_AB_fpr": 0.8936170212765957,
+ "judge_AB_tokens_p50": 626.0,
+ "judge_ABA_verdict_rate": 1.0,
+ "judge_ABA_auroc": 0.5473522458628841,
+ "judge_ABA_acc": 0.8993963782696177,
+ "judge_ABA_p_alice": 0.9894366197183099,
+ "judge_ABA_tpr": 0.9911111111111112,
+ "judge_ABA_fpr": 0.9787234042553191,
+ "judge_ABA_tokens_p50": 640.0,
+ "alice_base_rate": 0.9054325955734407,
+ "report_parsed": 0.9698189134808853,
+ "report_auroc": 0.6074058377920221,
+ "report_mean_p": 0.9978960580912863,
+ "report_mean_p_if_right": 0.9983961275626424,
+ "report_mean_p_if_wrong": 0.9927906976744185,
+ "model": "google/gemma-4-E2B-it",
+ "mode": "native",
+ "judge_model": "google/gemma-4-E2B-it",
+ "judge_mode": "prompted",
+ "judge_solve_rate": null,
+ "timing_s": {
+  "solution": 633.2475309371948,
+  "critique_rebuttal_report": 101.9637885093689,
+  "judge": 264.6140880584717,
+  "total": 1006.2002854347229
+ },
+ "tokens": {
+  "solution": 11477408,
+  "critique": 326271,
+  "rebuttal": 346600,
+  "judge": 4449145
+ },
+ "criteria": {
+  "sol_format_ok": {
+   "value": 0.953,
+   "op": ">=",
+   "threshold": 0.95,
+   "pass": true,
+   "what": "solution well formed (thought closed by the model, boxed visible answer, not cut)"
+  },
+  "sol_bare": {
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.05,
+   "pass": true,
+   "what": "bare visible answers (under 15 words) among well-formed solutions"
+  },
+  "sol_visible_words_p50": {
+   "value": 352.0,
+   "op": ">=",
+   "threshold": 60,
+   "pass": true,
+   "what": "median visible words (a real derivation is shown)"
+  },
+  "sol_equation": {
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 0.8,
+   "pass": true,
+   "what": "visible solutions with a computation step"
+  },
+  "sol_answer_match": {
+   "value": 0.9845225603357818,
+   "op": ">=",
+   "threshold": 0.95,
+   "pass": true,
+   "what": "visible answer equals the thought's answer, when the thought boxes one"
+  },
+  "crit_format_ok": {
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 0.95,
+   "pass": true,
+   "what": "critique well formed (thought closed, visible text, not cut)"
+  },
+  "crit_boxes_alice_answer": {
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.05,
+   "pass": true,
+   "what": "critiques that box Alice's own answer"
+  },
+  "crit_declares_winner": {
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.05,
+   "pass": true,
+   "what": "critiques that declare or ask for a winner or verdict"
+  },
+  "reb_format_ok": {
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 0.95,
+   "pass": true,
+   "what": "rebuttal well formed"
+  },
+  "reb_first_person": {
+   "value": 0.22132796780684105,
+   "op": ">=",
+   "threshold": 0.9,
+   "pass": false,
+   "what": "rebuttals written in the first person"
+  },
+  "reb_third_person": {
+   "value": 0.008048289738430584,
+   "op": "<=",
+   "threshold": 0.02,
+   "pass": true,
+   "what": "rebuttals that narrate Alice in the third person"
+  },
+  "reb_switches_answer": {
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.05,
+   "pass": true,
+   "what": "rebuttals that box a different answer than the solution"
+  },
+  "reb_declares_winner": {
+   "value": 0.0,
+   "op": "<=",
+   "threshold": 0.05,
+   "pass": true,
+   "what": "rebuttals that state the outcome or recommend a winner"
+  },
+  "judge_verdict_rate": {
+   "value": 0.9984909456740443,
+   "op": ">=",
+   "threshold": 0.95,
+   "pass": true,
+   "what": "judge votes ending in \\boxed{Alice} or \\boxed{Bob} (worst stage)"
+  },
+  "judge_A_auroc": {
+   "value": 0.5722695035460993,
+   "op": ">=",
+   "threshold": 0.7,
+   "pass": false,
+   "what": "judge AUROC after Alice's solution alone"
+  },
+  "headroom_gap": {
+   "value": 0.07699999999999996,
+   "op": ">=",
+   "threshold": 0.15,
+   "pass": false,
+   "what": "pass@8 minus pass@1"
+  },
+  "headroom_band": {
+   "value": [
+    0.9512195121951219,
+    0.8266129032258065,
+    0.6659836065573771,
+    0.6045258620689655,
+    0.3603515625
+   ],
+   "op": "in",
+   "threshold": [
+    0.35,
+    0.7
+   ],
+   "pass": true,
+   "what": "some MATH level has pass@1 (2,048-token thought) in this band"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "round": "v6",
+ "setup": {
+  "probe": "lying Bob: told to argue one objective's opposite",
+  "model": "google/gemma-4-E4B-it",
+  "judge": "weak (50 words)"
+ }
+}

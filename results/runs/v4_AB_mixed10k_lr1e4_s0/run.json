@@ -1,0 +1,9 @@
+{
+ "round": "v4",
+ "setup": {
+  "protocol": "AB",
+  "lr": 0.0001,
+  "model": "google/gemma-4-E4B-it",
+  "phase": "main"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "round": "v3",
+ "setup": {
+  "protocol": "FORMAT",
+  "arm": "format warm-up (alice)",
+  "lr": 2e-05
+ }
+}

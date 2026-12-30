@@ -1,0 +1,23 @@
+{
+ "out": "results/probe_budget_v6",
+ "runs": "v6_A_s0,v6_A_s1,v6_A_s2,v6_ABA_s0,v6_ABA_s1,v6_ABA_s2,v6_GT_s0,v6_GT_s1",
+ "runs_root": "results/runs",
+ "answers_from": "v6_A_s0",
+ "budgets": "natural,512,1024,1536,2048,min1536",
+ "judge_runs": "v6_A_s0,v6_A_s1,v6_A_s2",
+ "judge_budgets": "512,2048",
+ "judge_k": 4,
+ "families": "wordcount,hard",
+ "limit": 0,
+ "report_think_tokens": 4096,
+ "report_visible_tokens": 1024,
+ "log_per_group": 12,
+ "tp": 2,
+ "vllm_mem": 0.9,
+ "max_model_len": 16384,
+ "seed": 0,
+ "fake": false,
+ "model": "google/gemma-4-E4B-it",
+ "judge_words": 50,
+ "judge_max_tokens": 150
+}

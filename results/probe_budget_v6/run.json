@@ -1,0 +1,8 @@
+{
+ "round": "v6",
+ "setup": {
+  "probe": "thought budgets and a thinking judge",
+  "answers": "v6_A_s0 step 0",
+  "model": "google/gemma-4-E4B-it"
+ }
+}

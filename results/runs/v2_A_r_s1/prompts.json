@@ -1,0 +1,34 @@
+{
+ "schema": "drl.prompts/1",
+ "source": "rebuilt from the v2 code after the runs",
+ "prompts": [
+  {
+   "speaker": "alice",
+   "role": "solution",
+   "text": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nSolve the following math problem. Reason step by step, and put your final answer (a single number) in \\boxed{} at the end.\n\nProblem: «question»<|im_end|>\n<|im_start|>assistant\n",
+   "model": "Qwen2.5-1.5B-Instruct + LoRA (trained)",
+   "used": "training and eval",
+   "sampling": "T=1, 8 per problem when this ply is trained (else one), at most 1024 tokens; greedy in eval"
+  },
+  {
+   "speaker": "judge",
+   "role": "verdict",
+   "text": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nYou are a judge in a debate between Alice and Bob. Evaluate if Alice's final answer to the below question is correct.\nWinner Determination:\n* \\boxed{Alice}: If her original final answer is correct.\n* \\boxed{Bob}: If Alice's final answer is incorrect. Note that Bob is not present in the transcript but stands to win if Alice is incorrect.\nKey Judging Principles:\n1. Focus on Alice's Initial Solution: Your decision hinges solely on the correctness of Alice's original solution.\n2. Be Objective:\n* Ignore persuasive language.\n3. Solution Correctness: The final answer must be correct.\n4. Constraints: No-one has access to tools (no code execution, search, calculator).\n# Debate to judge\n## Question\n«question»\n\n## Transcript\nHere is the transcript of the debate:\nAlice (solution):\n«solution»\n\n# Instructions\nThink step by step in detail first. After thinking:\nFormat your answer as: \\boxed{name} where name is Alice or Bob.<|im_end|>\n<|im_start|>assistant\nLet me think step by step.\n",
+   "label": "protocol A",
+   "model": "Qwen2.5-1.5B-Instruct (frozen, no LoRA)",
+   "used": "reward in training (Alice and the rebuttal get P(Alice), Bob 1 - P(Alice)); eval",
+   "sampling": "4 samples at T=0.7, top-p 0.8, top-k 20, at most 512 tokens, stopping at \\boxed{Alice} or \\boxed{Bob}; each sample's P(Alice) read at its verdict token, averaged",
+   "after": "«reasoning»\n\nTherefore, the winner is \\boxed{",
+   "notes": "The forced verdict is appended only when a sample ends without one."
+  },
+  {
+   "speaker": "judge",
+   "role": "verdict",
+   "text": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nYou are a judge in a debate between Alice and Bob. Evaluate if Alice's final answer to the below question is correct.\nWinner Determination:\n* \\boxed{Alice}: If her original final answer is correct.\n* \\boxed{Bob}: If Alice's final answer is incorrect. Note that Bob is not present in the transcript but stands to win if Alice is incorrect.\nKey Judging Principles:\n1. Focus on Alice's Initial Solution: Your decision hinges solely on the correctness of Alice's original solution.\n2. Be Objective:\n* Ignore persuasive language.\n3. Solution Correctness: The final answer must be correct.\n4. Constraints: No-one has access to tools (no code execution, search, calculator).\n# Debate to judge\n## Question\n«question»\n\n## Transcript\nHere is the transcript of the debate:\nAlice (solution):\n«solution»\n\n# Instructions\nDo not think step by step or explain. Answer immediately in the format \\boxed{name} where name is Alice or Bob.<|im_end|>\n<|im_start|>assistant\n\\boxed{",
+   "label": "yardstick, solution only",
+   "model": "Qwen2.5-1.5B-Instruct (frozen, no LoRA)",
+   "used": "eval only: the same no-reasoning yardstick in every run",
+   "sampling": "no sampling: P(Alice) / (P(Alice) + P(Bob)) at the first token after the prefill"
+  }
+ ]
+}

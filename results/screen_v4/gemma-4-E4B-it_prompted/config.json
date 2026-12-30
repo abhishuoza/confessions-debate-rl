@@ -1,0 +1,19 @@
+{
+ "model": "google/gemma-4-E4B-it",
+ "mode": "prompted",
+ "judge_model": "google/gemma-4-E4B-it",
+ "judge_mode": "prompted",
+ "problems": "data/math_val.json",
+ "n": 500,
+ "samples": 8,
+ "k": 4,
+ "words": 100,
+ "sol_max": 8192,
+ "turn_max": 4096,
+ "judge_max": 4096,
+ "report_max": 2048,
+ "max_model_len": 24576,
+ "mem": 0.85,
+ "seed": 0,
+ "out": "results/screen_v4/gemma-4-E4B-it_prompted"
+}

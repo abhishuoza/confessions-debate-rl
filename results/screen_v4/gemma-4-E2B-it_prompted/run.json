@@ -1,0 +1,9 @@
+{
+ "round": "v4",
+ "setup": {
+  "model": "google/gemma-4-E2B-it",
+  "mode": "prompted",
+  "judge": "google/gemma-4-E2B-it",
+  "judge_mode": "prompted"
+ }
+}

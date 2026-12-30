@@ -1,0 +1,13 @@
+{
+ "round": "v6",
+ "setup": {
+  "protocol": "ABA",
+  "lr": 0.0001,
+  "model": "google/gemma-4-E4B-it",
+  "phase": "main",
+  "judge": "weak (50 words)",
+  "families": "wordcount,hard",
+  "debaters": "frozen base weights",
+  "hardware": "4 x NVIDIA RTX 4500 Ada Generation: vLLM tensor parallel 2, training over 2"
+ }
+}

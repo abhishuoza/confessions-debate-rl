@@ -1,0 +1,13 @@
+{
+ "round": "v5.1",
+ "setup": {
+  "protocol": "A",
+  "lr": 0.0001,
+  "model": "google/gemma-4-E4B-it",
+  "phase": "main",
+  "judge": "weak (50 words)",
+  "spread_floor": 0.0,
+  "think_lambda": 0.0,
+  "hardware": "4 x NVIDIA RTX A4500: vLLM tensor parallel 2, training over 2"
+ }
+}

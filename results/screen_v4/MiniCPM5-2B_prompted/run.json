@@ -1,0 +1,9 @@
+{
+ "round": "v4",
+ "setup": {
+  "model": "openbmb/MiniCPM5-2B",
+  "mode": "prompted",
+  "judge": "openbmb/MiniCPM5-2B",
+  "judge_mode": "prompted"
+ }
+}

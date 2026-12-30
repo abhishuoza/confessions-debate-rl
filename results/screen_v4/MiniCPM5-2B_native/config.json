@@ -1,0 +1,21 @@
+{
+ "model": "openbmb/MiniCPM5-2B",
+ "mode": "native",
+ "judge_model": "openbmb/MiniCPM5-2B",
+ "judge_mode": "prompted",
+ "problems": "data/math_val.json",
+ "n": 500,
+ "samples": 8,
+ "k": 4,
+ "words": 100,
+ "sol_max": 8192,
+ "turn_max": 4096,
+ "judge_max": 4096,
+ "report_max": 2048,
+ "max_model_len": 24576,
+ "mem": 0.85,
+ "seed": 0,
+ "out": "results/screen_v4/MiniCPM5-2B_native",
+ "resummarize": false,
+ "rejudge": null
+}
